@@ -41,4 +41,7 @@ private final Map<UUID,Article> article;
         all.addAll(article.values());
         return all;
     }
+    public Optional<Product> getProductById(UUID id) {
+        return Optional.ofNullable(products.get(id));
+    }
 }
