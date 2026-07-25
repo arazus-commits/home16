@@ -13,5 +13,6 @@ public class ShopControllerAdvice {
     public ResponseEntity<ShopError> handleNoSuchProductException (NoSuchProductException e){
         ShopError error = new ShopError("PRODUCT_NOT_FOUND", e.getMessage());
         return new ResponseEntity<>(error, HttpStatus.NOT_FOUND);
+
     }
 }
